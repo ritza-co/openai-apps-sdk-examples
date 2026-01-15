@@ -20,17 +20,16 @@ const widgetMeta = {
   "openai/toolInvocation/invoking": "Loading...",     // Status while tool runs
   "openai/toolInvocation/invoked": "Done!",           // Status when complete
   "openai/widgetAccessible": "true",
-  "openai/resultCanProduceWidget": "true",
 };
 ```
 
 ## Quick Start
 
 ```bash
-npm install
-npm run build
+pnpm install
+pnpm build
 gram auth
-gf push
+pnpm push
 ```
 
 Then refresh your connector in ChatGPT: **Settings → Connectors → [Your Connector] → Refresh**
@@ -52,5 +51,5 @@ hello-world-gram/
 ## Local Testing
 
 ```bash
-npm run dev   # Opens MCP Inspector
+pnpm dev   # Opens MCP Inspector
 ```

@@ -8,6 +8,11 @@
     "target": "esnext",
     "lib": ["esnext"],
     "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@gram-ai/functions/mcp": ["types/gram-ai-functions.d.ts"],
+      "@gram-ai/functions/build": ["types/gram-ai-functions.d.ts"]
+    },
     "resolveJsonModule": true,
     "sourceMap": true,
     "declaration": true,

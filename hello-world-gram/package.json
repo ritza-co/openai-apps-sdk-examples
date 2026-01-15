@@ -13,9 +13,9 @@
   },
   "scripts": {
     "dev": "mcp-inspector node ./src/server.ts",
-    "push": "gf push",
+    "push": "pnpm exec gf push --config gram.config.ts",
     "prebuild": "tsc -p tsconfig.json",
-    "build": "gf build"
+    "build": "pnpm exec gf build --config gram.config.ts"
   },
   "dependencies": {
     "@gram-ai/functions": "^0.8.1",
