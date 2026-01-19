@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "type": "deployment",
+  "sources": [
+    {
+      "type": "function",
+      "location": "dist/gram.zip",
+      "name": "hello-world-gram",
+      "slug": "hello-world-gram",
+      "runtime": "nodejs:22"
+    }
+  ]
+}

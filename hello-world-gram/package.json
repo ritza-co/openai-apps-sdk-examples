@@ -1,0 +1,29 @@
+{
+  "type": "module",
+  "name": "hello-world-gram",
+  "version": "0.0.0",
+  "description": "Minimal OpenAI App SDK example with widget rendering",
+  "private": true,
+  "keywords": ["mcp", "getgram.ai", "openai-apps"],
+  "license": "ISC",
+  "main": "dist/functions.js",
+  "files": ["src", "dist"],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "mcp-inspector node ./src/server.ts",
+    "push": "pnpm exec gf push --config gram.config.ts",
+    "prebuild": "tsc -p tsconfig.json",
+    "build": "pnpm exec gf build --config gram.config.ts"
+  },
+  "dependencies": {
+    "@gram-ai/functions": "^0.8.1",
+    "@modelcontextprotocol/sdk": "^1.21.1"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^0.17.1",
+    "@types/node": "22.x",
+    "typescript": "^5"
+  }
+}
